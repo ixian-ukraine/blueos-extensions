@@ -43,8 +43,12 @@ interrupts its connection.
 4. The **Refresh catalog** workflow collects published release metadata hourly.
    It can also be run manually from this repository's Actions tab.
 5. The workflow validates that every listed image is anonymously accessible in
-   GHCR before committing an updated `manifest.json`. If validation fails, the
-   existing catalog is retained.
+   GHCR. If the catalog changed, it pushes the new `manifest.json` to the
+   `catalog/refresh` branch, opens a pull request into `main` (`main` only accepts
+   pull requests) and merges it. If validation fails, the existing catalog is
+   retained; if the merge is refused, the pull request stays open for a maintainer.
+   This needs **Settings → Actions → General → Allow GitHub Actions to create and
+   approve pull requests** enabled for the organization and this repository.
 
 ### First publication of a package
 
