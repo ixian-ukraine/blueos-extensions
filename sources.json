@@ -10,5 +10,9 @@
   {
     "repository": "ixian-ukraine/blueos-extension-zerotier",
     "identifier": "ixian-ukraine.zerotier"
+  },
+  {
+    "repository": "ixian-ukraine/blueos-extension-cam-bridge",
+    "identifier": "ixian-ukraine.cam-bridge"
   }
 ]
