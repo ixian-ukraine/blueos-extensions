@@ -4,8 +4,126 @@
     "name": "Camera Bridge",
     "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
     "docker": "ghcr.io/ixian-ukraine/blueos-extension-cam-bridge",
-    "description": "IR and white-light control for the UGV IP cameras (Dahua; more vendors through drivers), used by the UGV streams pages.",
+    "description": "IR and white-light control for the UGV IP cameras (Dahua, Uniview; more vendors through drivers), used by the UGV streams pages.",
     "versions": {
+      "1.1.0": {
+        "tag": "1.1.0",
+        "type": "device-integration",
+        "authors": [
+          {
+            "name": "Pinnokio",
+            "email": "pinnokio@users.noreply.github.com"
+          }
+        ],
+        "company": {
+          "about": "Camera light control for the UGV streams pages",
+          "name": "Ixian Ukraine"
+        },
+        "filter_tags": [
+          "camera",
+          "dahua",
+          "uniview",
+          "illuminator"
+        ],
+        "extra_links": {
+          "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+          "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues"
+        },
+        "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+        "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues",
+        "readme": "<p>IR and white-light control for the UGV IP cameras (Dahua, Uniview; more vendors through drivers), used by the UGV streams pages.</p><p><a href=\"https://github.com/ixian-ukraine/blueos-extension-cam-bridge/blob/1.1.0/README.md\">Installation and usage documentation</a></p>",
+        "requirements": "core >= 1.1",
+        "permissions": {
+          "ExposedPorts": {
+            "8765/tcp": {}
+          },
+          "HostConfig": {
+            "PortBindings": {
+              "8765/tcp": [
+                {
+                  "HostPort": "8765"
+                }
+              ]
+            }
+          },
+          "Env": [
+            "CAM_NETS=192.168.2.0/24",
+            "DAHUA_USER=admin",
+            "DAHUA_PASS=",
+            "UNIVIEW_USER=admin",
+            "UNIVIEW_PASS="
+          ]
+        },
+        "images": [
+          {
+            "platform": {
+              "architecture": "arm64",
+              "os": "linux"
+            },
+            "digest": "sha256:b8b7bac43253bc6259974f1e745053e5f65f474a5ec44ea139c964db5cc5a588",
+            "expanded_size": 53298644
+          }
+        ]
+      },
+      "1.1.0-rc.1": {
+        "tag": "1.1.0-rc.1",
+        "type": "device-integration",
+        "authors": [
+          {
+            "name": "Pinnokio",
+            "email": "pinnokio@users.noreply.github.com"
+          }
+        ],
+        "company": {
+          "about": "Camera light control for the UGV streams pages",
+          "name": "Ixian Ukraine"
+        },
+        "filter_tags": [
+          "camera",
+          "dahua",
+          "uniview",
+          "illuminator"
+        ],
+        "extra_links": {
+          "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+          "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues"
+        },
+        "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+        "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues",
+        "readme": "<p>IR and white-light control for the UGV IP cameras (Dahua, Uniview; more vendors through drivers), used by the UGV streams pages.</p><p><a href=\"https://github.com/ixian-ukraine/blueos-extension-cam-bridge/blob/1.1.0-rc.1/README.md\">Installation and usage documentation</a></p>",
+        "requirements": "core >= 1.1",
+        "permissions": {
+          "ExposedPorts": {
+            "8765/tcp": {}
+          },
+          "HostConfig": {
+            "PortBindings": {
+              "8765/tcp": [
+                {
+                  "HostPort": "8765"
+                }
+              ]
+            }
+          },
+          "Env": [
+            "CAM_NETS=192.168.2.0/24",
+            "DAHUA_USER=admin",
+            "DAHUA_PASS=",
+            "UNIVIEW_USER=admin",
+            "UNIVIEW_PASS="
+          ]
+        },
+        "images": [
+          {
+            "platform": {
+              "architecture": "arm64",
+              "os": "linux"
+            },
+            "digest": "sha256:e5b09252cb9e8f871671435a14d25fb2af91553798760aca0b65879a0bbc5d4d",
+            "expanded_size": 53298644
+          }
+        ]
+      },
       "1.0.0": {
         "tag": "1.0.0",
         "type": "device-integration",
