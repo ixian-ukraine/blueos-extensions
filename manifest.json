@@ -119,64 +119,6 @@
             "expanded_size": 53298644
           }
         ]
-      },
-      "1.0.0": {
-        "tag": "1.0.0",
-        "type": "device-integration",
-        "authors": [
-          {
-            "name": "Pinnokio",
-            "email": "pinnokio@users.noreply.github.com"
-          }
-        ],
-        "company": {
-          "about": "Camera light control for the UGV streams pages",
-          "name": "Ixian Ukraine"
-        },
-        "filter_tags": [
-          "camera",
-          "dahua",
-          "illuminator"
-        ],
-        "extra_links": {
-          "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
-          "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues"
-        },
-        "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
-        "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues",
-        "readme": "<p>IR and white-light control for the UGV IP cameras (Dahua; more vendors through drivers), used by the UGV streams pages.</p><p><a href=\"https://github.com/ixian-ukraine/blueos-extension-cam-bridge/blob/1.0.0/README.md\">Installation and usage documentation</a></p>",
-        "requirements": "core >= 1.1",
-        "permissions": {
-          "ExposedPorts": {
-            "8765/tcp": {}
-          },
-          "HostConfig": {
-            "PortBindings": {
-              "8765/tcp": [
-                {
-                  "HostPort": "8765"
-                }
-              ]
-            }
-          },
-          "Env": [
-            "CAM_NETS=192.168.2.0/24",
-            "DAHUA_USER=admin",
-            "DAHUA_PASS=",
-            "UNIVIEW_USER=admin",
-            "UNIVIEW_PASS="
-          ]
-        },
-        "images": [
-          {
-            "platform": {
-              "architecture": "arm64",
-              "os": "linux"
-            },
-            "digest": "sha256:9a74bb8705de99b0ed8b837503d029feaf4b353c1cff3bd265937de1009fc11b",
-            "expanded_size": 53291006
-          }
-        ]
       }
     }
   },
