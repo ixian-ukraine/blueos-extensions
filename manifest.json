@@ -6,6 +6,61 @@
     "docker": "ghcr.io/ixian-ukraine/blueos-extension-cam-bridge",
     "description": "IR and white-light control for the UGV IP cameras (Dahua, Uniview; more vendors through drivers), used by the UGV streams pages.",
     "versions": {
+      "1.3.0": {
+        "tag": "1.3.0",
+        "type": "device-integration",
+        "authors": [
+          {
+            "name": "Pinnokio",
+            "email": "pinnokio@users.noreply.github.com"
+          }
+        ],
+        "company": {
+          "about": "Camera light control for the UGV streams pages",
+          "name": "Ixian Ukraine"
+        },
+        "filter_tags": [
+          "camera",
+          "dahua",
+          "uniview",
+          "illuminator"
+        ],
+        "extra_links": {
+          "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+          "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues"
+        },
+        "website": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge",
+        "support": "https://github.com/ixian-ukraine/blueos-extension-cam-bridge/issues",
+        "readme": "<p>IR and white-light control for the UGV IP cameras (Dahua, Uniview; more vendors through drivers), used by the UGV streams pages.</p><p><a href=\"https://github.com/ixian-ukraine/blueos-extension-cam-bridge/blob/1.3.0/README.md\">Installation and usage documentation</a></p>",
+        "requirements": "core >= 1.1",
+        "permissions": {
+          "ExposedPorts": {
+            "8765/tcp": {}
+          },
+          "HostConfig": {
+            "PortBindings": {
+              "8765/tcp": [
+                {
+                  "HostPort": "8765"
+                }
+              ]
+            },
+            "Binds": [
+              "/usr/blueos/extensions/cam-bridge:/usr/blueos/extensions/cam-bridge"
+            ]
+          }
+        },
+        "images": [
+          {
+            "platform": {
+              "architecture": "arm64",
+              "os": "linux"
+            },
+            "digest": "sha256:1b3f1ddc6b9d7bc5003a14dd7bb2a354b1600694adb4b8ec133e6f5f2b14aaf2",
+            "expanded_size": 53461940
+          }
+        ]
+      },
       "1.2.0": {
         "tag": "1.2.0",
         "type": "device-integration",
